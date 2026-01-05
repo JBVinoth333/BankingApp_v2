@@ -2,7 +2,7 @@ package projectBank;
 
 import java.time.LocalDateTime;
 
-class Transaction {
+class Transaction implements ShowDate{
 	final int operationID;
 	final LocalDateTime date;
 	final double money;
@@ -23,7 +23,7 @@ class Transaction {
 		return operationID;
 	}
 
-	LocalDateTime getTime() {
+	public LocalDateTime getTime() {
 		return date;
 	}
 

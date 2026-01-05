@@ -2,7 +2,7 @@ package projectBank;
 
 import java.time.LocalDateTime;
 
-class Sms {
+class Sms implements ShowDate{
     final String title;
     final LocalDateTime date;
     final String discription;
@@ -15,7 +15,7 @@ class Sms {
      account = senter;
     }
 
-    LocalDateTime getTime(){
+    public LocalDateTime getTime(){
         return date;
     }
 
